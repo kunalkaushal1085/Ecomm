@@ -1,6 +1,7 @@
 env
-.env
 __pycache__
 .pyc
 media
 migrations
+config.bat
+node_modules
